@@ -1,0 +1,64 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6964e504ee6d749fb303c07d",
+  "agent_purpose": "assistant",
+  "description": "Returns customer support answers with sources, confidence scores, follow-up suggestions, and escalation flags",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources_used": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ],
+      "needs_human_escalation": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "I'm happy to help you with resetting your password! To reset your password, please go to the login page on our website and click on the 'Forgot Password?' link. Follow the instructions provided\u2014you'll typically be asked to enter your registered email address to receive a password reset link. If you encounter any issues or do not receive the email, please let us know for further assistance.",
+      "sources_used": [],
+      "confidence": 0.8,
+      "follow_up_suggestions": [
+        "I didn't receive the password reset email\u2014what should I do?",
+        "Can I change my password after logging in?",
+        "How do I update my email address?"
+      ],
+      "needs_human_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-15T07:45:45Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T12:12:41.867479",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "I'm happy to help you with resetting your password! To reset your password, please go to the login page on our website and click on the 'Forgot Password?' link. Follow the instructions provided\u2014you'll typically be asked to enter your registered email address to receive a password reset link. If you encounter any issues or do not receive the email, please let us know for further assistance.",
+      "sources_used": [],
+      "confidence": 0.8,
+      "follow_up_suggestions": [
+        "I didn't receive the password reset email\u2014what should I do?",
+        "Can I change my password after logging in?",
+        "How do I update my email address?"
+      ],
+      "needs_human_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-15T07:45:45Z"
+    }
+  },
+  "test_passed": true
+}

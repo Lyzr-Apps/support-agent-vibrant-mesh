@@ -1,0 +1,18 @@
+{
+  "workflow_created": true,
+  "agents_created": true,
+  "total_agents": 1,
+  "agent_ids": {
+    "customer_support_agent": "6964e504ee6d749fb303c07d"
+  },
+  "knowledge_bases": {
+    "website_knowledge_base": {
+      "rag_id": "6964e4f2ee18986913061741",
+      "rag_name": "websiteknowledgebase4d6x"
+    }
+  },
+  "response_schemas_saved": [
+    "customer_support_agent_response.json"
+  ],
+  "last_updated": "2026-01-12T00:00:00Z"
+}

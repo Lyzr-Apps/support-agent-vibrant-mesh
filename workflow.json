@@ -1,0 +1,76 @@
+{
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-12T00:00:00Z",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "customer_support_agent",
+      "type": "Agent",
+      "label": "Customer Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6964e504ee6d749fb303c07d",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "customer_support_agent"
+    },
+    {
+      "source": "customer_support_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6964e504ee6d749fb303c07d",
+      "name": "Customer Support Agent",
+      "description": "Answers customer support queries by searching website knowledge base, provides accurate and helpful responses with context awareness, maintains conversational memory for follow-up questions",
+      "agent_role": "Customer Support Specialist with Website Knowledge Access",
+      "provider_id": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "6964e4f2ee18986913061741",
+      "rag_name": "websiteknowledgebase4d6x",
+      "features": [
+        "KNOWLEDGE_BASE",
+        "MEMORY"
+      ],
+      "response_schema_file": "response_schemas/customer_support_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6964e4f2ee18986913061741",
+      "rag_name": "websiteknowledgebase4d6x",
+      "name": "Website Knowledge Base",
+      "description": "Knowledge base containing website content for customer support queries - provides accurate context-aware responses",
+      "used_by_agents": ["6964e504ee6d749fb303c07d"]
+    }
+  ]
+}
